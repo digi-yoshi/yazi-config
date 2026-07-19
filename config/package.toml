@@ -1,0 +1,29 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "598cdb6"
+hash = "1e3b6c8b03dae81c3672ec9e9700b666"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-enter"
+rev = "598cdb6"
+hash = "2ede7b0f1beade8390be1b52cfed6a49"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "598cdb6"
+hash = "b94720e0ef40cb0e97093fabd9694775"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-filter"
+rev = "598cdb6"
+hash = "c8695b60cdf205d9ee71efcba4fd40af"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "0f9204b"
+hash = "5ebc8659108fcb68fe853e523115ed3c"
+
+[[flavor.deps]]
+use = "Chromium-3-Oxide/everforest-medium"
+rev = "e1ead7b"
+hash = "774b4f996ea82cf49797435c523d06aa"
